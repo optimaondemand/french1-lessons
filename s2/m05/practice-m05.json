@@ -3,6 +3,15 @@
  "course": "French 1 · Semester 2",
  "title": "Module 5 · La ville · City Life",
  "audioBase": "../../audio/",
+ "module": "m05",
+ "tenses": [
+  "present",
+  "passe_compose"
+ ],
+ "studio": true,
+ "studioLabel": "L'atelier des verbes",
+ "mix": true,
+ "stars": true,
  "words": [
   {
    "t": "la ville",
@@ -119,6 +128,29 @@
      "êtes allé(e)(s)",
      "sont allé(e)s"
     ]
+   },
+   "pat": {
+    "passe_compose": "etre"
+   },
+   "hi": {
+    "passe_compose": [
+     "suis allé[(e)]",
+     "es allé[(e)]",
+     "est allé[(e)]",
+     "sommes allé[(e)s]",
+     "êtes allé[(e)(s)]",
+     "sont allé[(e)s]"
+    ]
+   },
+   "audio": {
+    "passe_compose": [
+     "../../wl-widgets/library/fr/audio/aller-passe_compose-0.mp3",
+     "../../wl-widgets/library/fr/audio/aller-passe_compose-1.mp3",
+     "../../wl-widgets/library/fr/audio/aller-passe_compose-2.mp3",
+     "../../wl-widgets/library/fr/audio/aller-passe_compose-3.mp3",
+     "../../wl-widgets/library/fr/audio/aller-passe_compose-4.mp3",
+     "../../wl-widgets/library/fr/audio/aller-passe_compose-5.mp3"
+    ]
    }
   },
   {
@@ -142,6 +174,46 @@
      "êtes arrivé(e)(s)",
      "sont arrivé(e)s"
     ]
+   },
+   "pat": {
+    "present": "reg",
+    "passe_compose": "etre"
+   },
+   "hi": {
+    "present": [
+     "arrive",
+     "arrives",
+     "arrive",
+     "arrivons",
+     "arrivez",
+     "arrivent"
+    ],
+    "passe_compose": [
+     "suis arrivé[(e)]",
+     "es arrivé[(e)]",
+     "est arrivé[(e)]",
+     "sommes arrivé[(e)s]",
+     "êtes arrivé[(e)(s)]",
+     "sont arrivé[(e)s]"
+    ]
+   },
+   "audio": {
+    "present": [
+     "../../wl-widgets/library/fr/audio/arriver-present-0.mp3",
+     "../../wl-widgets/library/fr/audio/arriver-present-1.mp3",
+     "../../wl-widgets/library/fr/audio/arriver-present-2.mp3",
+     "../../wl-widgets/library/fr/audio/arriver-present-3.mp3",
+     "../../wl-widgets/library/fr/audio/arriver-present-4.mp3",
+     "../../wl-widgets/library/fr/audio/arriver-present-5.mp3"
+    ],
+    "passe_compose": [
+     "../../wl-widgets/library/fr/audio/arriver-passe_compose-0.mp3",
+     "../../wl-widgets/library/fr/audio/arriver-passe_compose-1.mp3",
+     "../../wl-widgets/library/fr/audio/arriver-passe_compose-2.mp3",
+     "../../wl-widgets/library/fr/audio/arriver-passe_compose-3.mp3",
+     "../../wl-widgets/library/fr/audio/arriver-passe_compose-4.mp3",
+     "../../wl-widgets/library/fr/audio/arriver-passe_compose-5.mp3"
+    ]
    }
   },
   {
@@ -157,6 +229,29 @@
      "avez",
      "ont"
     ]
+   },
+   "pat": {
+    "present": "irr"
+   },
+   "hi": {
+    "present": [
+     "ai",
+     "as",
+     "a",
+     "avons",
+     "avez",
+     "ont"
+    ]
+   },
+   "audio": {
+    "present": [
+     "../../wl-widgets/library/fr/audio/avoir-present-0.mp3",
+     "../../wl-widgets/library/fr/audio/avoir-present-1.mp3",
+     "../../wl-widgets/library/fr/audio/avoir-present-2.mp3",
+     "../../wl-widgets/library/fr/audio/avoir-present-3.mp3",
+     "../../wl-widgets/library/fr/audio/avoir-present-4.mp3",
+     "../../wl-widgets/library/fr/audio/avoir-present-5.mp3"
+    ]
    }
   },
   {
@@ -171,6 +266,67 @@
      "sommes descendu(e)s",
      "êtes descendu(e)(s)",
      "sont descendu(e)s"
+    ]
+   },
+   "pat": {
+    "passe_compose": "etre"
+   },
+   "hi": {
+    "passe_compose": [
+     "suis descendu[(e)]",
+     "es descendu[(e)]",
+     "est descendu[(e)]",
+     "sommes descendu[(e)s]",
+     "êtes descendu[(e)(s)]",
+     "sont descendu[(e)s]"
+    ]
+   },
+   "audio": {
+    "passe_compose": [
+     "../../wl-widgets/library/fr/audio/descendre-passe_compose-0.mp3",
+     "../../wl-widgets/library/fr/audio/descendre-passe_compose-1.mp3",
+     "../../wl-widgets/library/fr/audio/descendre-passe_compose-2.mp3",
+     "../../wl-widgets/library/fr/audio/descendre-passe_compose-3.mp3",
+     "../../wl-widgets/library/fr/audio/descendre-passe_compose-4.mp3",
+     "../../wl-widgets/library/fr/audio/descendre-passe_compose-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "écouter",
+   "gloss": "to listen to",
+   "tag": "regular -er",
+   "forms": {
+    "present": [
+     "écoute",
+     "écoutes",
+     "écoute",
+     "écoutons",
+     "écoutez",
+     "écoutent"
+    ]
+   },
+   "pat": {
+    "present": "reg"
+   },
+   "hi": {
+    "present": [
+     "écoute",
+     "écoutes",
+     "écoute",
+     "écoutons",
+     "écoutez",
+     "écoutent"
+    ]
+   },
+   "audio": {
+    "present": [
+     "../../wl-widgets/library/fr/audio/ecouter-present-0.mp3",
+     "../../wl-widgets/library/fr/audio/ecouter-present-1.mp3",
+     "../../wl-widgets/library/fr/audio/ecouter-present-2.mp3",
+     "../../wl-widgets/library/fr/audio/ecouter-present-3.mp3",
+     "../../wl-widgets/library/fr/audio/ecouter-present-4.mp3",
+     "../../wl-widgets/library/fr/audio/ecouter-present-5.mp3"
     ]
    }
   },
@@ -195,6 +351,46 @@
      "êtes entré(e)(s)",
      "sont entré(e)s"
     ]
+   },
+   "pat": {
+    "present": "reg",
+    "passe_compose": "etre"
+   },
+   "hi": {
+    "present": [
+     "entre",
+     "entres",
+     "entre",
+     "entrons",
+     "entrez",
+     "entrent"
+    ],
+    "passe_compose": [
+     "suis entré[(e)]",
+     "es entré[(e)]",
+     "est entré[(e)]",
+     "sommes entré[(e)s]",
+     "êtes entré[(e)(s)]",
+     "sont entré[(e)s]"
+    ]
+   },
+   "audio": {
+    "present": [
+     "../../wl-widgets/library/fr/audio/entrer-present-0.mp3",
+     "../../wl-widgets/library/fr/audio/entrer-present-1.mp3",
+     "../../wl-widgets/library/fr/audio/entrer-present-2.mp3",
+     "../../wl-widgets/library/fr/audio/entrer-present-3.mp3",
+     "../../wl-widgets/library/fr/audio/entrer-present-4.mp3",
+     "../../wl-widgets/library/fr/audio/entrer-present-5.mp3"
+    ],
+    "passe_compose": [
+     "../../wl-widgets/library/fr/audio/entrer-passe_compose-0.mp3",
+     "../../wl-widgets/library/fr/audio/entrer-passe_compose-1.mp3",
+     "../../wl-widgets/library/fr/audio/entrer-passe_compose-2.mp3",
+     "../../wl-widgets/library/fr/audio/entrer-passe_compose-3.mp3",
+     "../../wl-widgets/library/fr/audio/entrer-passe_compose-4.mp3",
+     "../../wl-widgets/library/fr/audio/entrer-passe_compose-5.mp3"
+    ]
    }
   },
   {
@@ -218,6 +414,84 @@
      "avez fait",
      "ont fait"
     ]
+   },
+   "pat": {
+    "present": "irr",
+    "passe_compose": "irr"
+   },
+   "hi": {
+    "present": [
+     "fais",
+     "fais",
+     "fait",
+     "faisons",
+     "faites",
+     "font"
+    ],
+    "passe_compose": [
+     "ai fait",
+     "as fait",
+     "a fait",
+     "avons fait",
+     "avez fait",
+     "ont fait"
+    ]
+   },
+   "audio": {
+    "present": [
+     "../../wl-widgets/library/fr/audio/faire-present-0.mp3",
+     "../../wl-widgets/library/fr/audio/faire-present-1.mp3",
+     "../../wl-widgets/library/fr/audio/faire-present-2.mp3",
+     "../../wl-widgets/library/fr/audio/faire-present-3.mp3",
+     "../../wl-widgets/library/fr/audio/faire-present-4.mp3",
+     "../../wl-widgets/library/fr/audio/faire-present-5.mp3"
+    ],
+    "passe_compose": [
+     "../../wl-widgets/library/fr/audio/faire-passe_compose-0.mp3",
+     "../../wl-widgets/library/fr/audio/faire-passe_compose-1.mp3",
+     "../../wl-widgets/library/fr/audio/faire-passe_compose-2.mp3",
+     "../../wl-widgets/library/fr/audio/faire-passe_compose-3.mp3",
+     "../../wl-widgets/library/fr/audio/faire-passe_compose-4.mp3",
+     "../../wl-widgets/library/fr/audio/faire-passe_compose-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "jouer",
+   "gloss": "to play",
+   "tag": "regular -er",
+   "forms": {
+    "present": [
+     "joue",
+     "joues",
+     "joue",
+     "jouons",
+     "jouez",
+     "jouent"
+    ]
+   },
+   "pat": {
+    "present": "reg"
+   },
+   "hi": {
+    "present": [
+     "joue",
+     "joues",
+     "joue",
+     "jouons",
+     "jouez",
+     "jouent"
+    ]
+   },
+   "audio": {
+    "present": [
+     "../../wl-widgets/library/fr/audio/jouer-present-0.mp3",
+     "../../wl-widgets/library/fr/audio/jouer-present-1.mp3",
+     "../../wl-widgets/library/fr/audio/jouer-present-2.mp3",
+     "../../wl-widgets/library/fr/audio/jouer-present-3.mp3",
+     "../../wl-widgets/library/fr/audio/jouer-present-4.mp3",
+     "../../wl-widgets/library/fr/audio/jouer-present-5.mp3"
+    ]
    }
   },
   {
@@ -232,6 +506,29 @@
      "avons mangé",
      "avez mangé",
      "ont mangé"
+    ]
+   },
+   "pat": {
+    "passe_compose": "reg"
+   },
+   "hi": {
+    "passe_compose": [
+     "ai mangé",
+     "as mangé",
+     "a mangé",
+     "avons mangé",
+     "avez mangé",
+     "ont mangé"
+    ]
+   },
+   "audio": {
+    "passe_compose": [
+     "../../wl-widgets/library/fr/audio/manger-passe_compose-0.mp3",
+     "../../wl-widgets/library/fr/audio/manger-passe_compose-1.mp3",
+     "../../wl-widgets/library/fr/audio/manger-passe_compose-2.mp3",
+     "../../wl-widgets/library/fr/audio/manger-passe_compose-3.mp3",
+     "../../wl-widgets/library/fr/audio/manger-passe_compose-4.mp3",
+     "../../wl-widgets/library/fr/audio/manger-passe_compose-5.mp3"
     ]
    }
   },
@@ -256,6 +553,84 @@
      "êtes monté(e)(s)",
      "sont monté(e)s"
     ]
+   },
+   "pat": {
+    "present": "reg",
+    "passe_compose": "etre"
+   },
+   "hi": {
+    "present": [
+     "monte",
+     "montes",
+     "monte",
+     "montons",
+     "montez",
+     "montent"
+    ],
+    "passe_compose": [
+     "suis monté[(e)]",
+     "es monté[(e)]",
+     "est monté[(e)]",
+     "sommes monté[(e)s]",
+     "êtes monté[(e)(s)]",
+     "sont monté[(e)s]"
+    ]
+   },
+   "audio": {
+    "present": [
+     "../../wl-widgets/library/fr/audio/monter-present-0.mp3",
+     "../../wl-widgets/library/fr/audio/monter-present-1.mp3",
+     "../../wl-widgets/library/fr/audio/monter-present-2.mp3",
+     "../../wl-widgets/library/fr/audio/monter-present-3.mp3",
+     "../../wl-widgets/library/fr/audio/monter-present-4.mp3",
+     "../../wl-widgets/library/fr/audio/monter-present-5.mp3"
+    ],
+    "passe_compose": [
+     "../../wl-widgets/library/fr/audio/monter-passe_compose-0.mp3",
+     "../../wl-widgets/library/fr/audio/monter-passe_compose-1.mp3",
+     "../../wl-widgets/library/fr/audio/monter-passe_compose-2.mp3",
+     "../../wl-widgets/library/fr/audio/monter-passe_compose-3.mp3",
+     "../../wl-widgets/library/fr/audio/monter-passe_compose-4.mp3",
+     "../../wl-widgets/library/fr/audio/monter-passe_compose-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "parler",
+   "gloss": "to speak",
+   "tag": "regular -er",
+   "forms": {
+    "passe_compose": [
+     "ai parlé",
+     "as parlé",
+     "a parlé",
+     "avons parlé",
+     "avez parlé",
+     "ont parlé"
+    ]
+   },
+   "pat": {
+    "passe_compose": "reg"
+   },
+   "hi": {
+    "passe_compose": [
+     "ai parlé",
+     "as parlé",
+     "a parlé",
+     "avons parlé",
+     "avez parlé",
+     "ont parlé"
+    ]
+   },
+   "audio": {
+    "passe_compose": [
+     "../../wl-widgets/library/fr/audio/parler-passe_compose-0.mp3",
+     "../../wl-widgets/library/fr/audio/parler-passe_compose-1.mp3",
+     "../../wl-widgets/library/fr/audio/parler-passe_compose-2.mp3",
+     "../../wl-widgets/library/fr/audio/parler-passe_compose-3.mp3",
+     "../../wl-widgets/library/fr/audio/parler-passe_compose-4.mp3",
+     "../../wl-widgets/library/fr/audio/parler-passe_compose-5.mp3"
+    ]
    }
   },
   {
@@ -271,6 +646,29 @@
      "êtes parti(e)(s)",
      "sont parti(e)s"
     ]
+   },
+   "pat": {
+    "passe_compose": "etre"
+   },
+   "hi": {
+    "passe_compose": [
+     "suis parti[(e)]",
+     "es parti[(e)]",
+     "est parti[(e)]",
+     "sommes parti[(e)s]",
+     "êtes parti[(e)(s)]",
+     "sont parti[(e)s]"
+    ]
+   },
+   "audio": {
+    "passe_compose": [
+     "../../wl-widgets/library/fr/audio/partir-passe_compose-0.mp3",
+     "../../wl-widgets/library/fr/audio/partir-passe_compose-1.mp3",
+     "../../wl-widgets/library/fr/audio/partir-passe_compose-2.mp3",
+     "../../wl-widgets/library/fr/audio/partir-passe_compose-3.mp3",
+     "../../wl-widgets/library/fr/audio/partir-passe_compose-4.mp3",
+     "../../wl-widgets/library/fr/audio/partir-passe_compose-5.mp3"
+    ]
    }
   },
   {
@@ -285,6 +683,67 @@
      "avons pris",
      "avez pris",
      "ont pris"
+    ]
+   },
+   "pat": {
+    "passe_compose": "irr"
+   },
+   "hi": {
+    "passe_compose": [
+     "ai pris",
+     "as pris",
+     "a pris",
+     "avons pris",
+     "avez pris",
+     "ont pris"
+    ]
+   },
+   "audio": {
+    "passe_compose": [
+     "../../wl-widgets/library/fr/audio/prendre-passe_compose-0.mp3",
+     "../../wl-widgets/library/fr/audio/prendre-passe_compose-1.mp3",
+     "../../wl-widgets/library/fr/audio/prendre-passe_compose-2.mp3",
+     "../../wl-widgets/library/fr/audio/prendre-passe_compose-3.mp3",
+     "../../wl-widgets/library/fr/audio/prendre-passe_compose-4.mp3",
+     "../../wl-widgets/library/fr/audio/prendre-passe_compose-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "regarder",
+   "gloss": "to watch, look at",
+   "tag": "regular -er",
+   "forms": {
+    "present": [
+     "regarde",
+     "regardes",
+     "regarde",
+     "regardons",
+     "regardez",
+     "regardent"
+    ]
+   },
+   "pat": {
+    "present": "reg"
+   },
+   "hi": {
+    "present": [
+     "regarde",
+     "regardes",
+     "regarde",
+     "regardons",
+     "regardez",
+     "regardent"
+    ]
+   },
+   "audio": {
+    "present": [
+     "../../wl-widgets/library/fr/audio/regarder-present-0.mp3",
+     "../../wl-widgets/library/fr/audio/regarder-present-1.mp3",
+     "../../wl-widgets/library/fr/audio/regarder-present-2.mp3",
+     "../../wl-widgets/library/fr/audio/regarder-present-3.mp3",
+     "../../wl-widgets/library/fr/audio/regarder-present-4.mp3",
+     "../../wl-widgets/library/fr/audio/regarder-present-5.mp3"
     ]
    }
   },
@@ -309,6 +768,46 @@
      "êtes rentré(e)(s)",
      "sont rentré(e)s"
     ]
+   },
+   "pat": {
+    "present": "reg",
+    "passe_compose": "etre"
+   },
+   "hi": {
+    "present": [
+     "rentre",
+     "rentres",
+     "rentre",
+     "rentrons",
+     "rentrez",
+     "rentrent"
+    ],
+    "passe_compose": [
+     "suis rentré[(e)]",
+     "es rentré[(e)]",
+     "est rentré[(e)]",
+     "sommes rentré[(e)s]",
+     "êtes rentré[(e)(s)]",
+     "sont rentré[(e)s]"
+    ]
+   },
+   "audio": {
+    "present": [
+     "../../wl-widgets/library/fr/audio/rentrer-present-0.mp3",
+     "../../wl-widgets/library/fr/audio/rentrer-present-1.mp3",
+     "../../wl-widgets/library/fr/audio/rentrer-present-2.mp3",
+     "../../wl-widgets/library/fr/audio/rentrer-present-3.mp3",
+     "../../wl-widgets/library/fr/audio/rentrer-present-4.mp3",
+     "../../wl-widgets/library/fr/audio/rentrer-present-5.mp3"
+    ],
+    "passe_compose": [
+     "../../wl-widgets/library/fr/audio/rentrer-passe_compose-0.mp3",
+     "../../wl-widgets/library/fr/audio/rentrer-passe_compose-1.mp3",
+     "../../wl-widgets/library/fr/audio/rentrer-passe_compose-2.mp3",
+     "../../wl-widgets/library/fr/audio/rentrer-passe_compose-3.mp3",
+     "../../wl-widgets/library/fr/audio/rentrer-passe_compose-4.mp3",
+     "../../wl-widgets/library/fr/audio/rentrer-passe_compose-5.mp3"
+    ]
    }
   },
   {
@@ -324,6 +823,29 @@
      "êtes resté(e)(s)",
      "sont resté(e)s"
     ]
+   },
+   "pat": {
+    "passe_compose": "etre"
+   },
+   "hi": {
+    "passe_compose": [
+     "suis resté[(e)]",
+     "es resté[(e)]",
+     "est resté[(e)]",
+     "sommes resté[(e)s]",
+     "êtes resté[(e)(s)]",
+     "sont resté[(e)s]"
+    ]
+   },
+   "audio": {
+    "passe_compose": [
+     "../../wl-widgets/library/fr/audio/rester-passe_compose-0.mp3",
+     "../../wl-widgets/library/fr/audio/rester-passe_compose-1.mp3",
+     "../../wl-widgets/library/fr/audio/rester-passe_compose-2.mp3",
+     "../../wl-widgets/library/fr/audio/rester-passe_compose-3.mp3",
+     "../../wl-widgets/library/fr/audio/rester-passe_compose-4.mp3",
+     "../../wl-widgets/library/fr/audio/rester-passe_compose-5.mp3"
+    ]
    }
   },
   {
@@ -338,6 +860,29 @@
      "sommes sorti(e)s",
      "êtes sorti(e)(s)",
      "sont sorti(e)s"
+    ]
+   },
+   "pat": {
+    "passe_compose": "etre"
+   },
+   "hi": {
+    "passe_compose": [
+     "suis sorti[(e)]",
+     "es sorti[(e)]",
+     "est sorti[(e)]",
+     "sommes sorti[(e)s]",
+     "êtes sorti[(e)(s)]",
+     "sont sorti[(e)s]"
+    ]
+   },
+   "audio": {
+    "passe_compose": [
+     "../../wl-widgets/library/fr/audio/sortir-passe_compose-0.mp3",
+     "../../wl-widgets/library/fr/audio/sortir-passe_compose-1.mp3",
+     "../../wl-widgets/library/fr/audio/sortir-passe_compose-2.mp3",
+     "../../wl-widgets/library/fr/audio/sortir-passe_compose-3.mp3",
+     "../../wl-widgets/library/fr/audio/sortir-passe_compose-4.mp3",
+     "../../wl-widgets/library/fr/audio/sortir-passe_compose-5.mp3"
     ]
    }
   },
@@ -362,7 +907,1019 @@
      "êtes tombé(e)(s)",
      "sont tombé(e)s"
     ]
+   },
+   "pat": {
+    "present": "reg",
+    "passe_compose": "etre"
+   },
+   "hi": {
+    "present": [
+     "tombe",
+     "tombes",
+     "tombe",
+     "tombons",
+     "tombez",
+     "tombent"
+    ],
+    "passe_compose": [
+     "suis tombé[(e)]",
+     "es tombé[(e)]",
+     "est tombé[(e)]",
+     "sommes tombé[(e)s]",
+     "êtes tombé[(e)(s)]",
+     "sont tombé[(e)s]"
+    ]
+   },
+   "audio": {
+    "present": [
+     "../../wl-widgets/library/fr/audio/tomber-present-0.mp3",
+     "../../wl-widgets/library/fr/audio/tomber-present-1.mp3",
+     "../../wl-widgets/library/fr/audio/tomber-present-2.mp3",
+     "../../wl-widgets/library/fr/audio/tomber-present-3.mp3",
+     "../../wl-widgets/library/fr/audio/tomber-present-4.mp3",
+     "../../wl-widgets/library/fr/audio/tomber-present-5.mp3"
+    ],
+    "passe_compose": [
+     "../../wl-widgets/library/fr/audio/tomber-passe_compose-0.mp3",
+     "../../wl-widgets/library/fr/audio/tomber-passe_compose-1.mp3",
+     "../../wl-widgets/library/fr/audio/tomber-passe_compose-2.mp3",
+     "../../wl-widgets/library/fr/audio/tomber-passe_compose-3.mp3",
+     "../../wl-widgets/library/fr/audio/tomber-passe_compose-4.mp3",
+     "../../wl-widgets/library/fr/audio/tomber-passe_compose-5.mp3"
+    ]
    }
   }
- ]
+ ],
+ "patterns": [
+  {
+   "id": "present:reg",
+   "tense": "present",
+   "label": "Regular -er",
+   "rule": "Drop <b>-er</b> and add the endings: <b>e, es, e, ons, ez, ent</b>. Nothing else changes.",
+   "verbs": [
+    "arriver",
+    "écouter",
+    "entrer",
+    "jouer",
+    "monter",
+    "regarder",
+    "rentrer",
+    "tomber"
+   ]
+  },
+  {
+   "id": "present:irr",
+   "tense": "present",
+   "label": "One of a kind",
+   "rule": "These verbs follow no pattern: learn each one by heart.",
+   "verbs": [
+    "avoir",
+    "faire"
+   ]
+  },
+  {
+   "id": "passe_compose:reg",
+   "tense": "passe_compose",
+   "label": "Regular: avoir + -é or -i",
+   "rule": "The present of <b>avoir</b> (ai, as, a, avons, avez, ont) + the past participle: <b>-er</b> verbs end in <b>-é</b> (<i>parlé</i>), <b>-ir</b> verbs in <b>-i</b> (<i>fini</i>).",
+   "verbs": [
+    "manger",
+    "parler"
+   ]
+  },
+  {
+   "id": "passe_compose:irr",
+   "tense": "passe_compose",
+   "label": "Avoir + a special participle",
+   "rule": "The helper is still <b>avoir</b> (ai, as, a, avons, avez, ont), but the past participle is its own word: learn it with the verb.",
+   "verbs": [
+    "faire",
+    "prendre"
+   ]
+  },
+  {
+   "id": "passe_compose:etre",
+   "tense": "passe_compose",
+   "label": "With être",
+   "rule": "Verbs of coming and going take <b>être</b> (suis, es, est, sommes, êtes, sont), and the participle <b>agrees</b> with the subject: add <b>-e</b> for feminine, <b>-s</b> for plural (<i>elle est allée</i>).",
+   "verbs": [
+    "aller",
+    "arriver",
+    "descendre",
+    "entrer",
+    "monter",
+    "partir",
+    "rentrer",
+    "rester",
+    "sortir",
+    "tomber"
+   ]
+  }
+ ],
+ "semester": [
+  {
+   "inf": "aller",
+   "tenses": [
+    "present",
+    "passe_compose"
+   ],
+   "audio": {
+    "present": [
+     "../../wl-widgets/library/fr/audio/aller-present-0.mp3",
+     "../../wl-widgets/library/fr/audio/aller-present-1.mp3",
+     "../../wl-widgets/library/fr/audio/aller-present-2.mp3",
+     "../../wl-widgets/library/fr/audio/aller-present-3.mp3",
+     "../../wl-widgets/library/fr/audio/aller-present-4.mp3",
+     "../../wl-widgets/library/fr/audio/aller-present-5.mp3"
+    ],
+    "passe_compose": [
+     "../../wl-widgets/library/fr/audio/aller-passe_compose-0.mp3",
+     "../../wl-widgets/library/fr/audio/aller-passe_compose-1.mp3",
+     "../../wl-widgets/library/fr/audio/aller-passe_compose-2.mp3",
+     "../../wl-widgets/library/fr/audio/aller-passe_compose-3.mp3",
+     "../../wl-widgets/library/fr/audio/aller-passe_compose-4.mp3",
+     "../../wl-widgets/library/fr/audio/aller-passe_compose-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "avoir",
+   "tenses": [
+    "present"
+   ],
+   "audio": {
+    "present": [
+     "../../wl-widgets/library/fr/audio/avoir-present-0.mp3",
+     "../../wl-widgets/library/fr/audio/avoir-present-1.mp3",
+     "../../wl-widgets/library/fr/audio/avoir-present-2.mp3",
+     "../../wl-widgets/library/fr/audio/avoir-present-3.mp3",
+     "../../wl-widgets/library/fr/audio/avoir-present-4.mp3",
+     "../../wl-widgets/library/fr/audio/avoir-present-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "écouter",
+   "tenses": [
+    "present",
+    "passe_compose"
+   ],
+   "audio": {
+    "present": [
+     "../../wl-widgets/library/fr/audio/ecouter-present-0.mp3",
+     "../../wl-widgets/library/fr/audio/ecouter-present-1.mp3",
+     "../../wl-widgets/library/fr/audio/ecouter-present-2.mp3",
+     "../../wl-widgets/library/fr/audio/ecouter-present-3.mp3",
+     "../../wl-widgets/library/fr/audio/ecouter-present-4.mp3",
+     "../../wl-widgets/library/fr/audio/ecouter-present-5.mp3"
+    ],
+    "passe_compose": [
+     "../../wl-widgets/library/fr/audio/ecouter-passe_compose-0.mp3",
+     "../../wl-widgets/library/fr/audio/ecouter-passe_compose-1.mp3",
+     "../../wl-widgets/library/fr/audio/ecouter-passe_compose-2.mp3",
+     "../../wl-widgets/library/fr/audio/ecouter-passe_compose-3.mp3",
+     "../../wl-widgets/library/fr/audio/ecouter-passe_compose-4.mp3",
+     "../../wl-widgets/library/fr/audio/ecouter-passe_compose-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "faire",
+   "tenses": [
+    "present",
+    "passe_compose"
+   ],
+   "audio": {
+    "present": [
+     "../../wl-widgets/library/fr/audio/faire-present-0.mp3",
+     "../../wl-widgets/library/fr/audio/faire-present-1.mp3",
+     "../../wl-widgets/library/fr/audio/faire-present-2.mp3",
+     "../../wl-widgets/library/fr/audio/faire-present-3.mp3",
+     "../../wl-widgets/library/fr/audio/faire-present-4.mp3",
+     "../../wl-widgets/library/fr/audio/faire-present-5.mp3"
+    ],
+    "passe_compose": [
+     "../../wl-widgets/library/fr/audio/faire-passe_compose-0.mp3",
+     "../../wl-widgets/library/fr/audio/faire-passe_compose-1.mp3",
+     "../../wl-widgets/library/fr/audio/faire-passe_compose-2.mp3",
+     "../../wl-widgets/library/fr/audio/faire-passe_compose-3.mp3",
+     "../../wl-widgets/library/fr/audio/faire-passe_compose-4.mp3",
+     "../../wl-widgets/library/fr/audio/faire-passe_compose-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "aimer",
+   "tenses": [
+    "present"
+   ],
+   "audio": {
+    "present": [
+     "../../wl-widgets/library/fr/audio/aimer-present-0.mp3",
+     "../../wl-widgets/library/fr/audio/aimer-present-1.mp3",
+     "../../wl-widgets/library/fr/audio/aimer-present-2.mp3",
+     "../../wl-widgets/library/fr/audio/aimer-present-3.mp3",
+     "../../wl-widgets/library/fr/audio/aimer-present-4.mp3",
+     "../../wl-widgets/library/fr/audio/aimer-present-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "jouer",
+   "tenses": [
+    "present",
+    "passe_compose"
+   ],
+   "audio": {
+    "present": [
+     "../../wl-widgets/library/fr/audio/jouer-present-0.mp3",
+     "../../wl-widgets/library/fr/audio/jouer-present-1.mp3",
+     "../../wl-widgets/library/fr/audio/jouer-present-2.mp3",
+     "../../wl-widgets/library/fr/audio/jouer-present-3.mp3",
+     "../../wl-widgets/library/fr/audio/jouer-present-4.mp3",
+     "../../wl-widgets/library/fr/audio/jouer-present-5.mp3"
+    ],
+    "passe_compose": [
+     "../../wl-widgets/library/fr/audio/jouer-passe_compose-0.mp3",
+     "../../wl-widgets/library/fr/audio/jouer-passe_compose-1.mp3",
+     "../../wl-widgets/library/fr/audio/jouer-passe_compose-2.mp3",
+     "../../wl-widgets/library/fr/audio/jouer-passe_compose-3.mp3",
+     "../../wl-widgets/library/fr/audio/jouer-passe_compose-4.mp3",
+     "../../wl-widgets/library/fr/audio/jouer-passe_compose-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "visiter",
+   "tenses": [
+    "present",
+    "passe_compose"
+   ],
+   "audio": {
+    "present": [
+     "../../wl-widgets/library/fr/audio/visiter-present-0.mp3",
+     "../../wl-widgets/library/fr/audio/visiter-present-1.mp3",
+     "../../wl-widgets/library/fr/audio/visiter-present-2.mp3",
+     "../../wl-widgets/library/fr/audio/visiter-present-3.mp3",
+     "../../wl-widgets/library/fr/audio/visiter-present-4.mp3",
+     "../../wl-widgets/library/fr/audio/visiter-present-5.mp3"
+    ],
+    "passe_compose": [
+     "../../wl-widgets/library/fr/audio/visiter-passe_compose-0.mp3",
+     "../../wl-widgets/library/fr/audio/visiter-passe_compose-1.mp3",
+     "../../wl-widgets/library/fr/audio/visiter-passe_compose-2.mp3",
+     "../../wl-widgets/library/fr/audio/visiter-passe_compose-3.mp3",
+     "../../wl-widgets/library/fr/audio/visiter-passe_compose-4.mp3",
+     "../../wl-widgets/library/fr/audio/visiter-passe_compose-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "commander",
+   "tenses": [
+    "present"
+   ],
+   "audio": {
+    "present": [
+     "../../wl-widgets/library/fr/audio/commander-present-0.mp3",
+     "../../wl-widgets/library/fr/audio/commander-present-1.mp3",
+     "../../wl-widgets/library/fr/audio/commander-present-2.mp3",
+     "../../wl-widgets/library/fr/audio/commander-present-3.mp3",
+     "../../wl-widgets/library/fr/audio/commander-present-4.mp3",
+     "../../wl-widgets/library/fr/audio/commander-present-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "goûter",
+   "tenses": [
+    "present"
+   ],
+   "audio": {
+    "present": [
+     "../../wl-widgets/library/fr/audio/gouter-present-0.mp3",
+     "../../wl-widgets/library/fr/audio/gouter-present-1.mp3",
+     "../../wl-widgets/library/fr/audio/gouter-present-2.mp3",
+     "../../wl-widgets/library/fr/audio/gouter-present-3.mp3",
+     "../../wl-widgets/library/fr/audio/gouter-present-4.mp3",
+     "../../wl-widgets/library/fr/audio/gouter-present-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "prendre",
+   "tenses": [
+    "present",
+    "passe_compose"
+   ],
+   "audio": {
+    "present": [
+     "../../wl-widgets/library/fr/audio/prendre-present-0.mp3",
+     "../../wl-widgets/library/fr/audio/prendre-present-1.mp3",
+     "../../wl-widgets/library/fr/audio/prendre-present-2.mp3",
+     "../../wl-widgets/library/fr/audio/prendre-present-3.mp3",
+     "../../wl-widgets/library/fr/audio/prendre-present-4.mp3",
+     "../../wl-widgets/library/fr/audio/prendre-present-5.mp3"
+    ],
+    "passe_compose": [
+     "../../wl-widgets/library/fr/audio/prendre-passe_compose-0.mp3",
+     "../../wl-widgets/library/fr/audio/prendre-passe_compose-1.mp3",
+     "../../wl-widgets/library/fr/audio/prendre-passe_compose-2.mp3",
+     "../../wl-widgets/library/fr/audio/prendre-passe_compose-3.mp3",
+     "../../wl-widgets/library/fr/audio/prendre-passe_compose-4.mp3",
+     "../../wl-widgets/library/fr/audio/prendre-passe_compose-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "regarder",
+   "tenses": [
+    "present",
+    "passe_compose"
+   ],
+   "audio": {
+    "present": [
+     "../../wl-widgets/library/fr/audio/regarder-present-0.mp3",
+     "../../wl-widgets/library/fr/audio/regarder-present-1.mp3",
+     "../../wl-widgets/library/fr/audio/regarder-present-2.mp3",
+     "../../wl-widgets/library/fr/audio/regarder-present-3.mp3",
+     "../../wl-widgets/library/fr/audio/regarder-present-4.mp3",
+     "../../wl-widgets/library/fr/audio/regarder-present-5.mp3"
+    ],
+    "passe_compose": [
+     "../../wl-widgets/library/fr/audio/regarder-passe_compose-0.mp3",
+     "../../wl-widgets/library/fr/audio/regarder-passe_compose-1.mp3",
+     "../../wl-widgets/library/fr/audio/regarder-passe_compose-2.mp3",
+     "../../wl-widgets/library/fr/audio/regarder-passe_compose-3.mp3",
+     "../../wl-widgets/library/fr/audio/regarder-passe_compose-4.mp3",
+     "../../wl-widgets/library/fr/audio/regarder-passe_compose-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "danser",
+   "tenses": [
+    "present",
+    "passe_compose"
+   ],
+   "audio": {
+    "present": [
+     "../../wl-widgets/library/fr/audio/danser-present-0.mp3",
+     "../../wl-widgets/library/fr/audio/danser-present-1.mp3",
+     "../../wl-widgets/library/fr/audio/danser-present-2.mp3",
+     "../../wl-widgets/library/fr/audio/danser-present-3.mp3",
+     "../../wl-widgets/library/fr/audio/danser-present-4.mp3",
+     "../../wl-widgets/library/fr/audio/danser-present-5.mp3"
+    ],
+    "passe_compose": [
+     "../../wl-widgets/library/fr/audio/danser-passe_compose-0.mp3",
+     "../../wl-widgets/library/fr/audio/danser-passe_compose-1.mp3",
+     "../../wl-widgets/library/fr/audio/danser-passe_compose-2.mp3",
+     "../../wl-widgets/library/fr/audio/danser-passe_compose-3.mp3",
+     "../../wl-widgets/library/fr/audio/danser-passe_compose-4.mp3",
+     "../../wl-widgets/library/fr/audio/danser-passe_compose-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "finir",
+   "tenses": [
+    "passe_compose"
+   ],
+   "audio": {
+    "passe_compose": [
+     "../../wl-widgets/library/fr/audio/finir-passe_compose-0.mp3",
+     "../../wl-widgets/library/fr/audio/finir-passe_compose-1.mp3",
+     "../../wl-widgets/library/fr/audio/finir-passe_compose-2.mp3",
+     "../../wl-widgets/library/fr/audio/finir-passe_compose-3.mp3",
+     "../../wl-widgets/library/fr/audio/finir-passe_compose-4.mp3",
+     "../../wl-widgets/library/fr/audio/finir-passe_compose-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "gagner",
+   "tenses": [
+    "present",
+    "passe_compose"
+   ],
+   "audio": {
+    "present": [
+     "../../wl-widgets/library/fr/audio/gagner-present-0.mp3",
+     "../../wl-widgets/library/fr/audio/gagner-present-1.mp3",
+     "../../wl-widgets/library/fr/audio/gagner-present-2.mp3",
+     "../../wl-widgets/library/fr/audio/gagner-present-3.mp3",
+     "../../wl-widgets/library/fr/audio/gagner-present-4.mp3",
+     "../../wl-widgets/library/fr/audio/gagner-present-5.mp3"
+    ],
+    "passe_compose": [
+     "../../wl-widgets/library/fr/audio/gagner-passe_compose-0.mp3",
+     "../../wl-widgets/library/fr/audio/gagner-passe_compose-1.mp3",
+     "../../wl-widgets/library/fr/audio/gagner-passe_compose-2.mp3",
+     "../../wl-widgets/library/fr/audio/gagner-passe_compose-3.mp3",
+     "../../wl-widgets/library/fr/audio/gagner-passe_compose-4.mp3",
+     "../../wl-widgets/library/fr/audio/gagner-passe_compose-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "manger",
+   "tenses": [
+    "passe_compose"
+   ],
+   "audio": {
+    "passe_compose": [
+     "../../wl-widgets/library/fr/audio/manger-passe_compose-0.mp3",
+     "../../wl-widgets/library/fr/audio/manger-passe_compose-1.mp3",
+     "../../wl-widgets/library/fr/audio/manger-passe_compose-2.mp3",
+     "../../wl-widgets/library/fr/audio/manger-passe_compose-3.mp3",
+     "../../wl-widgets/library/fr/audio/manger-passe_compose-4.mp3",
+     "../../wl-widgets/library/fr/audio/manger-passe_compose-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "nager",
+   "tenses": [
+    "passe_compose"
+   ],
+   "audio": {
+    "passe_compose": [
+     "../../wl-widgets/library/fr/audio/nager-passe_compose-0.mp3",
+     "../../wl-widgets/library/fr/audio/nager-passe_compose-1.mp3",
+     "../../wl-widgets/library/fr/audio/nager-passe_compose-2.mp3",
+     "../../wl-widgets/library/fr/audio/nager-passe_compose-3.mp3",
+     "../../wl-widgets/library/fr/audio/nager-passe_compose-4.mp3",
+     "../../wl-widgets/library/fr/audio/nager-passe_compose-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "parler",
+   "tenses": [
+    "present",
+    "passe_compose"
+   ],
+   "audio": {
+    "present": [
+     "../../wl-widgets/library/fr/audio/parler-present-0.mp3",
+     "../../wl-widgets/library/fr/audio/parler-present-1.mp3",
+     "../../wl-widgets/library/fr/audio/parler-present-2.mp3",
+     "../../wl-widgets/library/fr/audio/parler-present-3.mp3",
+     "../../wl-widgets/library/fr/audio/parler-present-4.mp3",
+     "../../wl-widgets/library/fr/audio/parler-present-5.mp3"
+    ],
+    "passe_compose": [
+     "../../wl-widgets/library/fr/audio/parler-passe_compose-0.mp3",
+     "../../wl-widgets/library/fr/audio/parler-passe_compose-1.mp3",
+     "../../wl-widgets/library/fr/audio/parler-passe_compose-2.mp3",
+     "../../wl-widgets/library/fr/audio/parler-passe_compose-3.mp3",
+     "../../wl-widgets/library/fr/audio/parler-passe_compose-4.mp3",
+     "../../wl-widgets/library/fr/audio/parler-passe_compose-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "rencontrer",
+   "tenses": [
+    "present",
+    "passe_compose"
+   ],
+   "audio": {
+    "present": [
+     "../../wl-widgets/library/fr/audio/rencontrer-present-0.mp3",
+     "../../wl-widgets/library/fr/audio/rencontrer-present-1.mp3",
+     "../../wl-widgets/library/fr/audio/rencontrer-present-2.mp3",
+     "../../wl-widgets/library/fr/audio/rencontrer-present-3.mp3",
+     "../../wl-widgets/library/fr/audio/rencontrer-present-4.mp3",
+     "../../wl-widgets/library/fr/audio/rencontrer-present-5.mp3"
+    ],
+    "passe_compose": [
+     "../../wl-widgets/library/fr/audio/rencontrer-passe_compose-0.mp3",
+     "../../wl-widgets/library/fr/audio/rencontrer-passe_compose-1.mp3",
+     "../../wl-widgets/library/fr/audio/rencontrer-passe_compose-2.mp3",
+     "../../wl-widgets/library/fr/audio/rencontrer-passe_compose-3.mp3",
+     "../../wl-widgets/library/fr/audio/rencontrer-passe_compose-4.mp3",
+     "../../wl-widgets/library/fr/audio/rencontrer-passe_compose-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "rester",
+   "tenses": [
+    "present",
+    "passe_compose"
+   ],
+   "audio": {
+    "present": [
+     "../../wl-widgets/library/fr/audio/rester-present-0.mp3",
+     "../../wl-widgets/library/fr/audio/rester-present-1.mp3",
+     "../../wl-widgets/library/fr/audio/rester-present-2.mp3",
+     "../../wl-widgets/library/fr/audio/rester-present-3.mp3",
+     "../../wl-widgets/library/fr/audio/rester-present-4.mp3",
+     "../../wl-widgets/library/fr/audio/rester-present-5.mp3"
+    ],
+    "passe_compose": [
+     "../../wl-widgets/library/fr/audio/rester-passe_compose-0.mp3",
+     "../../wl-widgets/library/fr/audio/rester-passe_compose-1.mp3",
+     "../../wl-widgets/library/fr/audio/rester-passe_compose-2.mp3",
+     "../../wl-widgets/library/fr/audio/rester-passe_compose-3.mp3",
+     "../../wl-widgets/library/fr/audio/rester-passe_compose-4.mp3",
+     "../../wl-widgets/library/fr/audio/rester-passe_compose-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "venir",
+   "tenses": [
+    "present"
+   ],
+   "audio": {
+    "present": [
+     "../../wl-widgets/library/fr/audio/venir-present-0.mp3",
+     "../../wl-widgets/library/fr/audio/venir-present-1.mp3",
+     "../../wl-widgets/library/fr/audio/venir-present-2.mp3",
+     "../../wl-widgets/library/fr/audio/venir-present-3.mp3",
+     "../../wl-widgets/library/fr/audio/venir-present-4.mp3",
+     "../../wl-widgets/library/fr/audio/venir-present-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "voyager",
+   "tenses": [
+    "passe_compose"
+   ],
+   "audio": {
+    "passe_compose": [
+     "../../wl-widgets/library/fr/audio/voyager-passe_compose-0.mp3",
+     "../../wl-widgets/library/fr/audio/voyager-passe_compose-1.mp3",
+     "../../wl-widgets/library/fr/audio/voyager-passe_compose-2.mp3",
+     "../../wl-widgets/library/fr/audio/voyager-passe_compose-3.mp3",
+     "../../wl-widgets/library/fr/audio/voyager-passe_compose-4.mp3",
+     "../../wl-widgets/library/fr/audio/voyager-passe_compose-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "arriver",
+   "tenses": [
+    "present",
+    "passe_compose"
+   ],
+   "audio": {
+    "present": [
+     "../../wl-widgets/library/fr/audio/arriver-present-0.mp3",
+     "../../wl-widgets/library/fr/audio/arriver-present-1.mp3",
+     "../../wl-widgets/library/fr/audio/arriver-present-2.mp3",
+     "../../wl-widgets/library/fr/audio/arriver-present-3.mp3",
+     "../../wl-widgets/library/fr/audio/arriver-present-4.mp3",
+     "../../wl-widgets/library/fr/audio/arriver-present-5.mp3"
+    ],
+    "passe_compose": [
+     "../../wl-widgets/library/fr/audio/arriver-passe_compose-0.mp3",
+     "../../wl-widgets/library/fr/audio/arriver-passe_compose-1.mp3",
+     "../../wl-widgets/library/fr/audio/arriver-passe_compose-2.mp3",
+     "../../wl-widgets/library/fr/audio/arriver-passe_compose-3.mp3",
+     "../../wl-widgets/library/fr/audio/arriver-passe_compose-4.mp3",
+     "../../wl-widgets/library/fr/audio/arriver-passe_compose-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "descendre",
+   "tenses": [
+    "passe_compose"
+   ],
+   "audio": {
+    "passe_compose": [
+     "../../wl-widgets/library/fr/audio/descendre-passe_compose-0.mp3",
+     "../../wl-widgets/library/fr/audio/descendre-passe_compose-1.mp3",
+     "../../wl-widgets/library/fr/audio/descendre-passe_compose-2.mp3",
+     "../../wl-widgets/library/fr/audio/descendre-passe_compose-3.mp3",
+     "../../wl-widgets/library/fr/audio/descendre-passe_compose-4.mp3",
+     "../../wl-widgets/library/fr/audio/descendre-passe_compose-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "entrer",
+   "tenses": [
+    "present",
+    "passe_compose"
+   ],
+   "audio": {
+    "present": [
+     "../../wl-widgets/library/fr/audio/entrer-present-0.mp3",
+     "../../wl-widgets/library/fr/audio/entrer-present-1.mp3",
+     "../../wl-widgets/library/fr/audio/entrer-present-2.mp3",
+     "../../wl-widgets/library/fr/audio/entrer-present-3.mp3",
+     "../../wl-widgets/library/fr/audio/entrer-present-4.mp3",
+     "../../wl-widgets/library/fr/audio/entrer-present-5.mp3"
+    ],
+    "passe_compose": [
+     "../../wl-widgets/library/fr/audio/entrer-passe_compose-0.mp3",
+     "../../wl-widgets/library/fr/audio/entrer-passe_compose-1.mp3",
+     "../../wl-widgets/library/fr/audio/entrer-passe_compose-2.mp3",
+     "../../wl-widgets/library/fr/audio/entrer-passe_compose-3.mp3",
+     "../../wl-widgets/library/fr/audio/entrer-passe_compose-4.mp3",
+     "../../wl-widgets/library/fr/audio/entrer-passe_compose-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "monter",
+   "tenses": [
+    "present",
+    "passe_compose"
+   ],
+   "audio": {
+    "present": [
+     "../../wl-widgets/library/fr/audio/monter-present-0.mp3",
+     "../../wl-widgets/library/fr/audio/monter-present-1.mp3",
+     "../../wl-widgets/library/fr/audio/monter-present-2.mp3",
+     "../../wl-widgets/library/fr/audio/monter-present-3.mp3",
+     "../../wl-widgets/library/fr/audio/monter-present-4.mp3",
+     "../../wl-widgets/library/fr/audio/monter-present-5.mp3"
+    ],
+    "passe_compose": [
+     "../../wl-widgets/library/fr/audio/monter-passe_compose-0.mp3",
+     "../../wl-widgets/library/fr/audio/monter-passe_compose-1.mp3",
+     "../../wl-widgets/library/fr/audio/monter-passe_compose-2.mp3",
+     "../../wl-widgets/library/fr/audio/monter-passe_compose-3.mp3",
+     "../../wl-widgets/library/fr/audio/monter-passe_compose-4.mp3",
+     "../../wl-widgets/library/fr/audio/monter-passe_compose-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "partir",
+   "tenses": [
+    "passe_compose"
+   ],
+   "audio": {
+    "passe_compose": [
+     "../../wl-widgets/library/fr/audio/partir-passe_compose-0.mp3",
+     "../../wl-widgets/library/fr/audio/partir-passe_compose-1.mp3",
+     "../../wl-widgets/library/fr/audio/partir-passe_compose-2.mp3",
+     "../../wl-widgets/library/fr/audio/partir-passe_compose-3.mp3",
+     "../../wl-widgets/library/fr/audio/partir-passe_compose-4.mp3",
+     "../../wl-widgets/library/fr/audio/partir-passe_compose-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "rentrer",
+   "tenses": [
+    "present",
+    "passe_compose"
+   ],
+   "audio": {
+    "present": [
+     "../../wl-widgets/library/fr/audio/rentrer-present-0.mp3",
+     "../../wl-widgets/library/fr/audio/rentrer-present-1.mp3",
+     "../../wl-widgets/library/fr/audio/rentrer-present-2.mp3",
+     "../../wl-widgets/library/fr/audio/rentrer-present-3.mp3",
+     "../../wl-widgets/library/fr/audio/rentrer-present-4.mp3",
+     "../../wl-widgets/library/fr/audio/rentrer-present-5.mp3"
+    ],
+    "passe_compose": [
+     "../../wl-widgets/library/fr/audio/rentrer-passe_compose-0.mp3",
+     "../../wl-widgets/library/fr/audio/rentrer-passe_compose-1.mp3",
+     "../../wl-widgets/library/fr/audio/rentrer-passe_compose-2.mp3",
+     "../../wl-widgets/library/fr/audio/rentrer-passe_compose-3.mp3",
+     "../../wl-widgets/library/fr/audio/rentrer-passe_compose-4.mp3",
+     "../../wl-widgets/library/fr/audio/rentrer-passe_compose-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "sortir",
+   "tenses": [
+    "passe_compose"
+   ],
+   "audio": {
+    "passe_compose": [
+     "../../wl-widgets/library/fr/audio/sortir-passe_compose-0.mp3",
+     "../../wl-widgets/library/fr/audio/sortir-passe_compose-1.mp3",
+     "../../wl-widgets/library/fr/audio/sortir-passe_compose-2.mp3",
+     "../../wl-widgets/library/fr/audio/sortir-passe_compose-3.mp3",
+     "../../wl-widgets/library/fr/audio/sortir-passe_compose-4.mp3",
+     "../../wl-widgets/library/fr/audio/sortir-passe_compose-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "tomber",
+   "tenses": [
+    "present",
+    "passe_compose"
+   ],
+   "audio": {
+    "present": [
+     "../../wl-widgets/library/fr/audio/tomber-present-0.mp3",
+     "../../wl-widgets/library/fr/audio/tomber-present-1.mp3",
+     "../../wl-widgets/library/fr/audio/tomber-present-2.mp3",
+     "../../wl-widgets/library/fr/audio/tomber-present-3.mp3",
+     "../../wl-widgets/library/fr/audio/tomber-present-4.mp3",
+     "../../wl-widgets/library/fr/audio/tomber-present-5.mp3"
+    ],
+    "passe_compose": [
+     "../../wl-widgets/library/fr/audio/tomber-passe_compose-0.mp3",
+     "../../wl-widgets/library/fr/audio/tomber-passe_compose-1.mp3",
+     "../../wl-widgets/library/fr/audio/tomber-passe_compose-2.mp3",
+     "../../wl-widgets/library/fr/audio/tomber-passe_compose-3.mp3",
+     "../../wl-widgets/library/fr/audio/tomber-passe_compose-4.mp3",
+     "../../wl-widgets/library/fr/audio/tomber-passe_compose-5.mp3"
+    ]
+   }
+  }
+ ],
+ "library": "library/fr/verbs.json",
+ "libraryVerbs": [
+  {
+   "inf": "aimer",
+   "tenses": [
+    "present"
+   ]
+  },
+  {
+   "inf": "aller",
+   "tenses": [
+    "present",
+    "passe_compose"
+   ]
+  },
+  {
+   "inf": "arriver",
+   "tenses": [
+    "present",
+    "passe_compose"
+   ]
+  },
+  {
+   "inf": "avoir",
+   "tenses": [
+    "present"
+   ]
+  },
+  {
+   "inf": "chanter",
+   "tenses": [
+    "present"
+   ]
+  },
+  {
+   "inf": "commander",
+   "tenses": [
+    "present"
+   ]
+  },
+  {
+   "inf": "danser",
+   "tenses": [
+    "present",
+    "passe_compose"
+   ]
+  },
+  {
+   "inf": "descendre",
+   "tenses": [
+    "passe_compose"
+   ]
+  },
+  {
+   "inf": "écouter",
+   "tenses": [
+    "present",
+    "passe_compose"
+   ]
+  },
+  {
+   "inf": "entrer",
+   "tenses": [
+    "present",
+    "passe_compose"
+   ]
+  },
+  {
+   "inf": "être",
+   "tenses": [
+    "present"
+   ]
+  },
+  {
+   "inf": "étudier",
+   "tenses": [
+    "present"
+   ]
+  },
+  {
+   "inf": "faire",
+   "tenses": [
+    "present",
+    "passe_compose"
+   ]
+  },
+  {
+   "inf": "finir",
+   "tenses": [
+    "passe_compose"
+   ]
+  },
+  {
+   "inf": "gagner",
+   "tenses": [
+    "present",
+    "passe_compose"
+   ]
+  },
+  {
+   "inf": "goûter",
+   "tenses": [
+    "present"
+   ]
+  },
+  {
+   "inf": "jouer",
+   "tenses": [
+    "present",
+    "passe_compose"
+   ]
+  },
+  {
+   "inf": "manger",
+   "tenses": [
+    "passe_compose"
+   ]
+  },
+  {
+   "inf": "monter",
+   "tenses": [
+    "present",
+    "passe_compose"
+   ]
+  },
+  {
+   "inf": "nager",
+   "tenses": [
+    "passe_compose"
+   ]
+  },
+  {
+   "inf": "parler",
+   "tenses": [
+    "present",
+    "passe_compose"
+   ]
+  },
+  {
+   "inf": "partir",
+   "tenses": [
+    "passe_compose"
+   ]
+  },
+  {
+   "inf": "prendre",
+   "tenses": [
+    "present",
+    "passe_compose"
+   ]
+  },
+  {
+   "inf": "regarder",
+   "tenses": [
+    "present",
+    "passe_compose"
+   ]
+  },
+  {
+   "inf": "rencontrer",
+   "tenses": [
+    "present",
+    "passe_compose"
+   ]
+  },
+  {
+   "inf": "rentrer",
+   "tenses": [
+    "present",
+    "passe_compose"
+   ]
+  },
+  {
+   "inf": "rester",
+   "tenses": [
+    "present",
+    "passe_compose"
+   ]
+  },
+  {
+   "inf": "s'habiller",
+   "tenses": [
+    "present"
+   ]
+  },
+  {
+   "inf": "se coiffer",
+   "tenses": [
+    "present"
+   ]
+  },
+  {
+   "inf": "se coucher",
+   "tenses": [
+    "present"
+   ]
+  },
+  {
+   "inf": "se dépêcher",
+   "tenses": [
+    "present"
+   ]
+  },
+  {
+   "inf": "se doucher",
+   "tenses": [
+    "present"
+   ]
+  },
+  {
+   "inf": "se laver",
+   "tenses": [
+    "present"
+   ]
+  },
+  {
+   "inf": "se maquiller",
+   "tenses": [
+    "present"
+   ]
+  },
+  {
+   "inf": "se raser",
+   "tenses": [
+    "present"
+   ]
+  },
+  {
+   "inf": "se reposer",
+   "tenses": [
+    "present"
+   ]
+  },
+  {
+   "inf": "se retrouver",
+   "tenses": [
+    "present"
+   ]
+  },
+  {
+   "inf": "se réveiller",
+   "tenses": [
+    "present"
+   ]
+  },
+  {
+   "inf": "sortir",
+   "tenses": [
+    "passe_compose"
+   ]
+  },
+  {
+   "inf": "tomber",
+   "tenses": [
+    "present",
+    "passe_compose"
+   ]
+  },
+  {
+   "inf": "travailler",
+   "tenses": [
+    "present"
+   ]
+  },
+  {
+   "inf": "venir",
+   "tenses": [
+    "present"
+   ]
+  },
+  {
+   "inf": "visiter",
+   "tenses": [
+    "present",
+    "passe_compose"
+   ]
+  },
+  {
+   "inf": "voyager",
+   "tenses": [
+    "passe_compose"
+   ]
+  }
+ ],
+ "libraryLabel": "all my French so far",
+ "libraryNote": "Every verb from French 1 so far. ",
+ "how": "Extra practice with <b>this module's own words and verbs</b>, nothing new. In <b>L'atelier des verbes</b> (the verb workshop), first choose <b>which verbs</b>: this module's, the whole <b>semester so far</b>, or the <b>verb library</b> (every verb from French 1 so far), always in the tenses you know. Then fill in whole <b>verb tables</b>, drill one <b>pattern</b> at a time, or take the <b>Mixed challenge</b>. Press <b>🔊</b> to hear any form. Earn a <b>★</b> for each table and pattern you get perfect. Nothing is graded or recorded."
 }
