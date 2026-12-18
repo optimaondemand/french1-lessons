@@ -149,6 +149,27 @@ silence trimmed, loudness evened, converted to 64 kbps mono MP3. CC BY-SA 4.0 fi
 | intelligent | Sartus85 | CC BY-SA 4.0 | `vocab/s2m1-ll-intelligent.mp3` | https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-intelligent.wav |
 | intelligente | Sartus85 | CC BY-SA 4.0 | `vocab/s2m1-ll-intelligente.mp3` | https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-intelligente.wav |
 
+Added 2026-12-18 for the Semester 2 re-voicing (same processing):
+
+| Word | Speaker | Licence | Course file | Source |
+|---|---|---|---|---|
+| fais | Poslovitch | CC0 | `grammar/s2m1-pz-fais.mp3` | https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-fais.wav |
+| faisons | Poslovitch | CC0 | `grammar/s2m1-pz-faisons.mp3` | https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-faisons.wav |
+| fait | Poslovitch | CC0 | `grammar/s2m1-pz-fait.mp3` | https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-fait.wav |
+| faites | Poslovitch | CC0 | `grammar/s2m1-pz-faites.mp3` | https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-faites.wav |
+| font | Poslovitch | CC0 | `grammar/s2m1-pz-font.mp3` | https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-font.wav |
+| ce | Sartus85 | CC BY-SA 4.0 | `grammar/s2m2-pz-ce.mp3` | https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-ce.wav |
+| ces | Sartus85 | CC BY-SA 4.0 | `grammar/s2m2-pz-ces.mp3` | https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-ces.wav |
+| cette | Sartus85 | CC BY-SA 4.0 | `grammar/s2m2-pz-cette.mp3` | https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-cette.wav |
+| content | Sartus85 | CC BY-SA 4.0 | `vocab/s2m1-content.mp3` | https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-content.wav |
+| contente | Sartus85 | CC BY-SA 4.0 | `vocab/s2m1-contente.mp3` | https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-contente.wav |
+| heureuse | Sartus85 | CC BY-SA 4.0 | `vocab/s2m1-heureuse.mp3` | https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-heureuse.wav |
+| heureux | Sartus85 | CC BY-SA 4.0 | `vocab/s2m1-heureux.mp3` | https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-heureux.wav |
+| nerveuse | WikiLucas00 | CC BY-SA 4.0 | `vocab/s2m1-nerveuse.mp3` | https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-nerveuse.wav |
+| nerveux | Sartus85 | CC BY-SA 4.0 | `vocab/s2m1-nerveux.mp3` | https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-nerveux.wav |
+
+Semester 2 sentences, dictations and reading passages (re-voiced 2026-12-18): generated speech, ElevenLabs (voices Victoria and Leo), slowed 10% and loudness evened. The Semester 2 adjective and verb clips listed above are the human recordings.
+
 All other audio: Optima Academy Online (text-to-speech).
 
 ## Photos (Carte de France, `carte-de-france-M05.html`)
